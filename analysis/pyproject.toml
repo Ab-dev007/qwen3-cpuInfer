@@ -1,5 +1,5 @@
 [project]
-name = "qwen3-cpu-analysis"
+name = "qwen3-cpuinfer-analysis"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = []

@@ -1,4 +1,4 @@
-# qwen3-cpu
+# qwen3-cpuInfer
 
 Running Qwen3-0.6B on a CPU with a small C++ engine, written from scratch.
 

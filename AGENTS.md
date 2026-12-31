@@ -1,4 +1,4 @@
-# AGENTS.md: qwen3-cpu
+# AGENTS.md: qwen3-cpuInfer
 
 Learning build for HQ task I1 (Level 1: how an LLM runs). Follows the CPU inference video, part 1. Due 31 Jan 2027.
 
