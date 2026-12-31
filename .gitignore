@@ -17,3 +17,6 @@ __pycache__/
 /models/
 *.gguf
 *.safetensors
+
+# Score dumps from the reference check
+*.f32
