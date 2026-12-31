@@ -1,0 +1,19 @@
+build/
+.cache/
+compile_commands.json
+.DS_Store
+.vscode/
+.idea/
+.env
+*.profraw
+perf.data*
+.venv/
+__pycache__/
+
+# Video transcript: someone else's content, local only
+/transcript/
+
+# Model weights
+/models/
+*.gguf
+*.safetensors
