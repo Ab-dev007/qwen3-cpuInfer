@@ -20,3 +20,6 @@ __pycache__/
 
 # Score dumps from the reference check
 *.f32
+
+# Local working notes
+/AGENTS.md
